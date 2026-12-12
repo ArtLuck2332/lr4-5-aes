@@ -1,0 +1,14 @@
+{
+  "events": 15,
+  "counts": {
+    "encrypt/ok": 3,
+    "decrypt/ok": 3,
+    "decrypt/error": 9
+  },
+  "error_types": {
+    "InvalidTag": 3,
+    "ValueError": 6
+  },
+  "invalid_records": 0,
+  "review_required": true
+}

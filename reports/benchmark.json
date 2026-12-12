@@ -1,0 +1,549 @@
+{
+  "python": "3.14.10",
+  "cryptography": "49.0.0",
+  "platform": "Linux-7.2.15+kali-amd64-x86_64-with-glibc2.43",
+  "repeats": 3,
+  "scope": "File read/write + PBKDF2 + AES + registry/log; RSS peak whole isolated Linux process",
+  "trials": [
+    {
+      "mode": "GCM",
+      "bits": 256,
+      "bytes": 1024,
+      "trial": 1,
+      "operation": "encrypt",
+      "wall_ms": 120.881927,
+      "cpu_ms": 120.877908,
+      "peak_rss_kib": 37576
+    },
+    {
+      "mode": "GCM",
+      "bits": 256,
+      "bytes": 1024,
+      "trial": 1,
+      "operation": "decrypt",
+      "wall_ms": 117.146922,
+      "cpu_ms": 116.787208,
+      "peak_rss_kib": 37392
+    },
+    {
+      "mode": "GCM",
+      "bits": 256,
+      "bytes": 1024,
+      "trial": 2,
+      "operation": "encrypt",
+      "wall_ms": 123.12255,
+      "cpu_ms": 123.168408,
+      "peak_rss_kib": 37904
+    },
+    {
+      "mode": "GCM",
+      "bits": 256,
+      "bytes": 1024,
+      "trial": 2,
+      "operation": "decrypt",
+      "wall_ms": 124.253555,
+      "cpu_ms": 123.590009,
+      "peak_rss_kib": 37392
+    },
+    {
+      "mode": "GCM",
+      "bits": 256,
+      "bytes": 1024,
+      "trial": 3,
+      "operation": "encrypt",
+      "wall_ms": 129.446264,
+      "cpu_ms": 129.045009,
+      "peak_rss_kib": 37812
+    },
+    {
+      "mode": "GCM",
+      "bits": 256,
+      "bytes": 1024,
+      "trial": 3,
+      "operation": "decrypt",
+      "wall_ms": 115.219574,
+      "cpu_ms": 115.276208,
+      "peak_rss_kib": 37392
+    },
+    {
+      "mode": "CBC",
+      "bits": 256,
+      "bytes": 1024,
+      "trial": 1,
+      "operation": "encrypt",
+      "wall_ms": 117.518472,
+      "cpu_ms": 117.577608,
+      "peak_rss_kib": 37824
+    },
+    {
+      "mode": "CBC",
+      "bits": 256,
+      "bytes": 1024,
+      "trial": 1,
+      "operation": "decrypt",
+      "wall_ms": 126.861561,
+      "cpu_ms": 126.726808,
+      "peak_rss_kib": 37392
+    },
+    {
+      "mode": "CBC",
+      "bits": 256,
+      "bytes": 1024,
+      "trial": 2,
+      "operation": "encrypt",
+      "wall_ms": 122.61426,
+      "cpu_ms": 122.619308,
+      "peak_rss_kib": 37860
+    },
+    {
+      "mode": "CBC",
+      "bits": 256,
+      "bytes": 1024,
+      "trial": 2,
+      "operation": "decrypt",
+      "wall_ms": 119.334182,
+      "cpu_ms": 119.196707,
+      "peak_rss_kib": 37392
+    },
+    {
+      "mode": "CBC",
+      "bits": 256,
+      "bytes": 1024,
+      "trial": 3,
+      "operation": "encrypt",
+      "wall_ms": 118.258092,
+      "cpu_ms": 117.628908,
+      "peak_rss_kib": 37716
+    },
+    {
+      "mode": "CBC",
+      "bits": 256,
+      "bytes": 1024,
+      "trial": 3,
+      "operation": "decrypt",
+      "wall_ms": 127.259055,
+      "cpu_ms": 126.670209,
+      "peak_rss_kib": 37392
+    },
+    {
+      "mode": "CTR",
+      "bits": 256,
+      "bytes": 1024,
+      "trial": 1,
+      "operation": "encrypt",
+      "wall_ms": 120.226543,
+      "cpu_ms": 119.935008,
+      "peak_rss_kib": 37936
+    },
+    {
+      "mode": "CTR",
+      "bits": 256,
+      "bytes": 1024,
+      "trial": 1,
+      "operation": "decrypt",
+      "wall_ms": 120.569613,
+      "cpu_ms": 119.952908,
+      "peak_rss_kib": 37392
+    },
+    {
+      "mode": "CTR",
+      "bits": 256,
+      "bytes": 1024,
+      "trial": 2,
+      "operation": "encrypt",
+      "wall_ms": 120.036316,
+      "cpu_ms": 119.391907,
+      "peak_rss_kib": 37932
+    },
+    {
+      "mode": "CTR",
+      "bits": 256,
+      "bytes": 1024,
+      "trial": 2,
+      "operation": "decrypt",
+      "wall_ms": 122.204737,
+      "cpu_ms": 122.186908,
+      "peak_rss_kib": 37392
+    },
+    {
+      "mode": "CTR",
+      "bits": 256,
+      "bytes": 1024,
+      "trial": 3,
+      "operation": "encrypt",
+      "wall_ms": 138.482164,
+      "cpu_ms": 138.21631,
+      "peak_rss_kib": 37928
+    },
+    {
+      "mode": "CTR",
+      "bits": 256,
+      "bytes": 1024,
+      "trial": 3,
+      "operation": "decrypt",
+      "wall_ms": 117.938142,
+      "cpu_ms": 117.798208,
+      "peak_rss_kib": 37392
+    },
+    {
+      "mode": "GCM",
+      "bits": 256,
+      "bytes": 1048576,
+      "trial": 1,
+      "operation": "encrypt",
+      "wall_ms": 120.254276,
+      "cpu_ms": 120.288809,
+      "peak_rss_kib": 40876
+    },
+    {
+      "mode": "GCM",
+      "bits": 256,
+      "bytes": 1048576,
+      "trial": 1,
+      "operation": "decrypt",
+      "wall_ms": 126.094957,
+      "cpu_ms": 125.837708,
+      "peak_rss_kib": 40808
+    },
+    {
+      "mode": "GCM",
+      "bits": 256,
+      "bytes": 1048576,
+      "trial": 2,
+      "operation": "encrypt",
+      "wall_ms": 126.003408,
+      "cpu_ms": 125.705509,
+      "peak_rss_kib": 40732
+    },
+    {
+      "mode": "GCM",
+      "bits": 256,
+      "bytes": 1048576,
+      "trial": 2,
+      "operation": "decrypt",
+      "wall_ms": 132.794134,
+      "cpu_ms": 132.819408,
+      "peak_rss_kib": 40852
+    },
+    {
+      "mode": "GCM",
+      "bits": 256,
+      "bytes": 1048576,
+      "trial": 3,
+      "operation": "encrypt",
+      "wall_ms": 122.678837,
+      "cpu_ms": 122.605108,
+      "peak_rss_kib": 40724
+    },
+    {
+      "mode": "GCM",
+      "bits": 256,
+      "bytes": 1048576,
+      "trial": 3,
+      "operation": "decrypt",
+      "wall_ms": 122.029219,
+      "cpu_ms": 121.737808,
+      "peak_rss_kib": 40956
+    },
+    {
+      "mode": "CBC",
+      "bits": 256,
+      "bytes": 1048576,
+      "trial": 1,
+      "operation": "encrypt",
+      "wall_ms": 128.843801,
+      "cpu_ms": 128.782608,
+      "peak_rss_kib": 43040
+    },
+    {
+      "mode": "CBC",
+      "bits": 256,
+      "bytes": 1048576,
+      "trial": 1,
+      "operation": "decrypt",
+      "wall_ms": 125.022783,
+      "cpu_ms": 125.054908,
+      "peak_rss_kib": 44960
+    },
+    {
+      "mode": "CBC",
+      "bits": 256,
+      "bytes": 1048576,
+      "trial": 2,
+      "operation": "encrypt",
+      "wall_ms": 127.345855,
+      "cpu_ms": 127.358208,
+      "peak_rss_kib": 42872
+    },
+    {
+      "mode": "CBC",
+      "bits": 256,
+      "bytes": 1048576,
+      "trial": 2,
+      "operation": "decrypt",
+      "wall_ms": 134.889806,
+      "cpu_ms": 134.68281,
+      "peak_rss_kib": 45012
+    },
+    {
+      "mode": "CBC",
+      "bits": 256,
+      "bytes": 1048576,
+      "trial": 3,
+      "operation": "encrypt",
+      "wall_ms": 132.857081,
+      "cpu_ms": 132.868009,
+      "peak_rss_kib": 42944
+    },
+    {
+      "mode": "CBC",
+      "bits": 256,
+      "bytes": 1048576,
+      "trial": 3,
+      "operation": "decrypt",
+      "wall_ms": 135.336867,
+      "cpu_ms": 135.08731,
+      "peak_rss_kib": 45068
+    },
+    {
+      "mode": "CTR",
+      "bits": 256,
+      "bytes": 1048576,
+      "trial": 1,
+      "operation": "encrypt",
+      "wall_ms": 156.10778,
+      "cpu_ms": 152.633511,
+      "peak_rss_kib": 41656
+    },
+    {
+      "mode": "CTR",
+      "bits": 256,
+      "bytes": 1048576,
+      "trial": 1,
+      "operation": "decrypt",
+      "wall_ms": 133.445716,
+      "cpu_ms": 132.869909,
+      "peak_rss_kib": 42864
+    },
+    {
+      "mode": "CTR",
+      "bits": 256,
+      "bytes": 1048576,
+      "trial": 2,
+      "operation": "encrypt",
+      "wall_ms": 131.356206,
+      "cpu_ms": 131.363809,
+      "peak_rss_kib": 41852
+    },
+    {
+      "mode": "CTR",
+      "bits": 256,
+      "bytes": 1048576,
+      "trial": 2,
+      "operation": "decrypt",
+      "wall_ms": 123.609769,
+      "cpu_ms": 123.612209,
+      "peak_rss_kib": 43048
+    },
+    {
+      "mode": "CTR",
+      "bits": 256,
+      "bytes": 1048576,
+      "trial": 3,
+      "operation": "encrypt",
+      "wall_ms": 130.343772,
+      "cpu_ms": 130.286409,
+      "peak_rss_kib": 41832
+    },
+    {
+      "mode": "CTR",
+      "bits": 256,
+      "bytes": 1048576,
+      "trial": 3,
+      "operation": "decrypt",
+      "wall_ms": 131.987067,
+      "cpu_ms": 131.874409,
+      "peak_rss_kib": 43020
+    },
+    {
+      "mode": "GCM",
+      "bits": 256,
+      "bytes": 10485760,
+      "trial": 1,
+      "operation": "encrypt",
+      "wall_ms": 154.422631,
+      "cpu_ms": 154.41191,
+      "peak_rss_kib": 68468
+    },
+    {
+      "mode": "GCM",
+      "bits": 256,
+      "bytes": 10485760,
+      "trial": 1,
+      "operation": "decrypt",
+      "wall_ms": 146.776506,
+      "cpu_ms": 146.574109,
+      "peak_rss_kib": 77696
+    },
+    {
+      "mode": "GCM",
+      "bits": 256,
+      "bytes": 10485760,
+      "trial": 2,
+      "operation": "encrypt",
+      "wall_ms": 133.86785,
+      "cpu_ms": 133.81551,
+      "peak_rss_kib": 68348
+    },
+    {
+      "mode": "GCM",
+      "bits": 256,
+      "bytes": 10485760,
+      "trial": 2,
+      "operation": "decrypt",
+      "wall_ms": 135.247063,
+      "cpu_ms": 134.883409,
+      "peak_rss_kib": 77716
+    },
+    {
+      "mode": "GCM",
+      "bits": 256,
+      "bytes": 10485760,
+      "trial": 3,
+      "operation": "encrypt",
+      "wall_ms": 135.231135,
+      "cpu_ms": 134.18041,
+      "peak_rss_kib": 68288
+    },
+    {
+      "mode": "GCM",
+      "bits": 256,
+      "bytes": 10485760,
+      "trial": 3,
+      "operation": "decrypt",
+      "wall_ms": 147.664459,
+      "cpu_ms": 147.215111,
+      "peak_rss_kib": 77804
+    },
+    {
+      "mode": "CBC",
+      "bits": 256,
+      "bytes": 10485760,
+      "trial": 1,
+      "operation": "encrypt",
+      "wall_ms": 176.192171,
+      "cpu_ms": 175.890611,
+      "peak_rss_kib": 88792
+    },
+    {
+      "mode": "CBC",
+      "bits": 256,
+      "bytes": 10485760,
+      "trial": 1,
+      "operation": "decrypt",
+      "wall_ms": 171.996667,
+      "cpu_ms": 170.932911,
+      "peak_rss_kib": 118720
+    },
+    {
+      "mode": "CBC",
+      "bits": 256,
+      "bytes": 10485760,
+      "trial": 2,
+      "operation": "encrypt",
+      "wall_ms": 172.64942,
+      "cpu_ms": 172.598712,
+      "peak_rss_kib": 89108
+    },
+    {
+      "mode": "CBC",
+      "bits": 256,
+      "bytes": 10485760,
+      "trial": 2,
+      "operation": "decrypt",
+      "wall_ms": 185.855753,
+      "cpu_ms": 185.419212,
+      "peak_rss_kib": 118640
+    },
+    {
+      "mode": "CBC",
+      "bits": 256,
+      "bytes": 10485760,
+      "trial": 3,
+      "operation": "encrypt",
+      "wall_ms": 181.87099,
+      "cpu_ms": 181.781912,
+      "peak_rss_kib": 89112
+    },
+    {
+      "mode": "CBC",
+      "bits": 256,
+      "bytes": 10485760,
+      "trial": 3,
+      "operation": "decrypt",
+      "wall_ms": 178.321177,
+      "cpu_ms": 177.517812,
+      "peak_rss_kib": 118796
+    },
+    {
+      "mode": "CTR",
+      "bits": 256,
+      "bytes": 10485760,
+      "trial": 1,
+      "operation": "encrypt",
+      "wall_ms": 167.094948,
+      "cpu_ms": 166.18091,
+      "peak_rss_kib": 78848
+    },
+    {
+      "mode": "CTR",
+      "bits": 256,
+      "bytes": 10485760,
+      "trial": 1,
+      "operation": "decrypt",
+      "wall_ms": 168.149704,
+      "cpu_ms": 168.135411,
+      "peak_rss_kib": 98240
+    },
+    {
+      "mode": "CTR",
+      "bits": 256,
+      "bytes": 10485760,
+      "trial": 2,
+      "operation": "encrypt",
+      "wall_ms": 171.539995,
+      "cpu_ms": 171.493111,
+      "peak_rss_kib": 78672
+    },
+    {
+      "mode": "CTR",
+      "bits": 256,
+      "bytes": 10485760,
+      "trial": 2,
+      "operation": "decrypt",
+      "wall_ms": 169.382756,
+      "cpu_ms": 169.315611,
+      "peak_rss_kib": 98284
+    },
+    {
+      "mode": "CTR",
+      "bits": 256,
+      "bytes": 10485760,
+      "trial": 3,
+      "operation": "encrypt",
+      "wall_ms": 172.927799,
+      "cpu_ms": 172.272812,
+      "peak_rss_kib": 78700
+    },
+    {
+      "mode": "CTR",
+      "bits": 256,
+      "bytes": 10485760,
+      "trial": 3,
+      "operation": "decrypt",
+      "wall_ms": 167.572131,
+      "cpu_ms": 167.514912,
+      "peak_rss_kib": 98352
+    }
+  ]
+}

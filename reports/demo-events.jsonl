@@ -1,0 +1,15 @@
+{"utc": "2026-12-12T07:48:40.983635+00:00", "operation": "encrypt", "mode": "GCM", "bits": 256, "bytes": 4400, "result": "ok", "ms": 125.48583}
+{"utc": "2026-12-12T07:48:41.109400+00:00", "operation": "decrypt", "mode": "GCM", "bits": 256, "bytes": 4623, "result": "ok", "ms": 181.48994}
+{"utc": "2026-12-12T07:48:41.291562+00:00", "operation": "decrypt", "mode": "GCM", "bits": 256, "bytes": 4623, "result": "error", "error_type": "InvalidTag", "ms": 120.82066}
+{"utc": "2026-12-12T07:48:41.412837+00:00", "operation": "decrypt", "mode": "GCM", "bits": 256, "bytes": 4623, "result": "error", "error_type": "InvalidTag", "ms": 134.85963}
+{"utc": "2026-12-12T07:48:41.548109+00:00", "operation": "decrypt", "mode": "GCM", "bits": 256, "bytes": 4623, "result": "error", "error_type": "InvalidTag", "ms": 113.05511}
+{"utc": "2026-12-12T07:48:41.661458+00:00", "operation": "encrypt", "mode": "CBC", "bits": 256, "bytes": 4400, "result": "ok", "ms": 117.37105}
+{"utc": "2026-12-12T07:48:41.779069+00:00", "operation": "decrypt", "mode": "CBC", "bits": 256, "bytes": 4664, "result": "ok", "ms": 116.04698}
+{"utc": "2026-12-12T07:48:41.895494+00:00", "operation": "decrypt", "mode": "CBC", "bits": 256, "bytes": 4664, "result": "error", "error_type": "ValueError", "ms": 119.45683}
+{"utc": "2026-12-12T07:48:42.015387+00:00", "operation": "decrypt", "mode": "CBC", "bits": 256, "bytes": 4664, "result": "error", "error_type": "ValueError", "ms": 127.19913}
+{"utc": "2026-12-12T07:48:42.143017+00:00", "operation": "decrypt", "mode": "CBC", "bits": 256, "bytes": 4664, "result": "error", "error_type": "ValueError", "ms": 132.89141}
+{"utc": "2026-12-12T07:48:42.276230+00:00", "operation": "encrypt", "mode": "CTR", "bits": 256, "bytes": 4400, "result": "ok", "ms": 121.44917}
+{"utc": "2026-12-12T07:48:42.397905+00:00", "operation": "decrypt", "mode": "CTR", "bits": 256, "bytes": 4647, "result": "ok", "ms": 133.31077}
+{"utc": "2026-12-12T07:48:42.531576+00:00", "operation": "decrypt", "mode": "CTR", "bits": 256, "bytes": 4647, "result": "error", "error_type": "ValueError", "ms": 117.75801}
+{"utc": "2026-12-12T07:48:42.649756+00:00", "operation": "decrypt", "mode": "CTR", "bits": 256, "bytes": 4647, "result": "error", "error_type": "ValueError", "ms": 129.69395}
+{"utc": "2026-12-12T07:48:42.779851+00:00", "operation": "decrypt", "mode": "CTR", "bits": 256, "bytes": 4647, "result": "error", "error_type": "ValueError", "ms": 119.84186}

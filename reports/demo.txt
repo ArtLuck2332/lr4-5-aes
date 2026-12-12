@@ -1,0 +1,13 @@
+GCM roundtrip PASS
+GCM ciphertext REJECTED
+GCM tag REJECTED
+GCM wrong-password REJECTED
+CBC roundtrip PASS
+CBC ciphertext REJECTED
+CBC tag REJECTED
+CBC wrong-password REJECTED
+CTR roundtrip PASS
+CTR ciphertext REJECTED
+CTR tag REJECTED
+CTR wrong-password REJECTED
+Scenarios passed: 12 / 12

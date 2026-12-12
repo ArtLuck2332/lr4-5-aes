@@ -1,0 +1,127 @@
+test_empty (test_aes.Tests.test_empty) ... ok
+test_header (test_aes.Tests.test_header) ... ok
+test_invalid (test_aes.Tests.test_invalid) ... ok
+test_modes_sizes (test_aes.Tests.test_modes_sizes) ... ok
+test_no_output (test_aes.Tests.test_no_output) ... ok
+test_password (test_aes.Tests.test_password) ... ok
+test_tamper (test_aes.Tests.test_tamper) ... ok
+test_unique (test_aes.Tests.test_unique) ... /home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aae6c4f0>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab37970>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab37790>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab37880>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab37a60>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab37c40>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab37b50>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab37f10>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab60040>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab60310>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab37d30>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab60220>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab60130>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab605e0>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab604f0>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab60400>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab606d0>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab608b0>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab607c0>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab60a90>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab609a0>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab60c70>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab60b80>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab60e50>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab60d60>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab61030>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab37e20>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab61210>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab61300>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab61120>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab60f40>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab615d0>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab613f0>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab616c0>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab614e0>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab618a0>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab617b0>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/kali/Downloads/LR4-5_Mamanishvili/aes_lab.py:29: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f51aab61b70>
+  c.execute('CREATE TABLE IF NOT EXISTS used (id TEXT PRIMARY KEY, salt TEXT UNIQUE, mode TEXT, bits INTEGER, created TEXT, state TEXT)')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 4.773s
+
+OK

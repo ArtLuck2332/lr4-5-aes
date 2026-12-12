@@ -1,0 +1,74 @@
+[
+  {
+    "mode": "GCM",
+    "case": "roundtrip",
+    "result": "PASS",
+    "sha256": "e1462351b629b615270f6f1ad0f4abe45690b3edf56cb408da4623cd1021511e"
+  },
+  {
+    "mode": "GCM",
+    "case": "ciphertext",
+    "result": "REJECTED",
+    "error": "InvalidTag"
+  },
+  {
+    "mode": "GCM",
+    "case": "tag",
+    "result": "REJECTED",
+    "error": "InvalidTag"
+  },
+  {
+    "mode": "GCM",
+    "case": "wrong-password",
+    "result": "REJECTED",
+    "error": "InvalidTag"
+  },
+  {
+    "mode": "CBC",
+    "case": "roundtrip",
+    "result": "PASS",
+    "sha256": "e1462351b629b615270f6f1ad0f4abe45690b3edf56cb408da4623cd1021511e"
+  },
+  {
+    "mode": "CBC",
+    "case": "ciphertext",
+    "result": "REJECTED",
+    "error": "ValueError"
+  },
+  {
+    "mode": "CBC",
+    "case": "tag",
+    "result": "REJECTED",
+    "error": "ValueError"
+  },
+  {
+    "mode": "CBC",
+    "case": "wrong-password",
+    "result": "REJECTED",
+    "error": "ValueError"
+  },
+  {
+    "mode": "CTR",
+    "case": "roundtrip",
+    "result": "PASS",
+    "sha256": "e1462351b629b615270f6f1ad0f4abe45690b3edf56cb408da4623cd1021511e"
+  },
+  {
+    "mode": "CTR",
+    "case": "ciphertext",
+    "result": "REJECTED",
+    "error": "ValueError"
+  },
+  {
+    "mode": "CTR",
+    "case": "tag",
+    "result": "REJECTED",
+    "error": "ValueError"
+  },
+  {
+    "mode": "CTR",
+    "case": "wrong-password",
+    "result": "REJECTED",
+    "error": "ValueError"
+  }
+]
